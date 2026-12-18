@@ -1,0 +1,7 @@
+{
+  "algorithm": "AES-256-GCM",
+  "iv": "4c07bd5fc83ff6c9185acbee",
+  "originalHash": "0xcb155fe744ababc12bea0435e74f567c0c7c7b95859c91874c0bc524770d978f",
+  "encryptedFile": "outputs/encrypted.bin",
+  "keyFile": "outputs/encrypted.key"
+}

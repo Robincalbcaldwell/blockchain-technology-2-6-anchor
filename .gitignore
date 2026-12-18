@@ -3,6 +3,4 @@ cache/
 artifacts/
 .ipfs-data/
 outputs/encrypted.key
-outputs/encrypted.bin
-outputs/encrypted.meta.json
 .env
