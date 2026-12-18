@@ -1,0 +1,16 @@
+[
+  {
+    "label": "plain",
+    "cid": "QmU1zxCREdiwTRLH9GdD9Vnvrxvb99L5x3RhxhbPyrkGY6",
+    "hash": "0xcb155fe744ababc12bea0435e74f567c0c7c7b95859c91874c0bc524770d978f",
+    "transactionHash": "0x9cb18c50878c4ed969411ab81857d503fc20b217b291091ef0a79f36f4abb4e6",
+    "blockNumber": 2
+  },
+  {
+    "label": "encrypted",
+    "cid": "QmcUrBgppAvkomhb6iAAS5bsAP1sxJMBM2Cx5FSz32pQp3",
+    "hash": "0x69d170a3d3dc40d3319de1af69e985947f9747375b21dbff41825615922324b0",
+    "transactionHash": "0xb89fb966e3079f7351c5d256fa93571bffcc9c9a70d0555f26ae6d6155985616",
+    "blockNumber": 3
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "name": "blockchain-file-anchor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "IPFS file anchoring with SHA-256 verification and an on-chain practice registry",
+  "scripts": {
+    "compile": "hardhat --config hardhat.config.cjs compile",
+    "test": "hardhat --config hardhat.config.cjs test",
+    "node": "hardhat --config hardhat.config.cjs node",
+    "deploy:local": "hardhat --config hardhat.config.cjs run scripts/deploy.js --network localhost",
+    "anchor:local": "hardhat --config hardhat.config.cjs run scripts/anchor.js --network localhost",
+    "encrypt": "node scripts/encrypt.js sample-document.txt",
+    "upload:plain": "node scripts/ipfs-upload.js sample-document.txt outputs/plain.json",
+    "upload:encrypted": "node scripts/ipfs-upload.js outputs/encrypted.bin outputs/encrypted.json",
+    "verify:plain": "node scripts/verify.js outputs/plain.json",
+    "verify:encrypted": "node scripts/verify.js outputs/encrypted.json"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "hardhat": "2.22.19",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "16.4.7",
+    "ethers": "6.13.5",
+    "ipfs-core": "0.18.1"
+  }
+}

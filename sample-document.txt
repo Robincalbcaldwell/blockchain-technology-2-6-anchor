@@ -1,0 +1,5 @@
+Blockchain File Anchoring Assignment
+
+This sample document is uploaded to a local IPFS node.
+Its SHA-256 hash and CID are stored in the PracticeRegistry contract.
+The verification script downloads the CID and re-hashes the bytes.
